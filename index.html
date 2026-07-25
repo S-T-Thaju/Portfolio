@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thajun Bee - Portfolio Promotion</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: white;
+    }
+    .hero {
+      background: radial-gradient(circle at top left, #1e40af, #0f172a);
+    }
+    .gradient-text {
+      background: linear-gradient(to right, #38bdf8, #3b82f6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body>
+  <section class="hero h-screen flex items-center justify-center text-center px-6">
+    <div data-aos="fade-up" data-aos-duration="1200">
+      <h1 class="text-5xl md:text-7xl font-bold gradient-text">Hello, I'm Thajun Bee</h1>
+      <p class="text-xl mt-6 max-w-2xl mx-auto" data-aos="fade-in" data-aos-delay="500">
+        A passionate <span class="text-sky-400 font-semibold">AI & Data Science student</span> transforming ideas into beautifully crafted web experiences.
+      </p>
+      <p class="mt-4 text-lg" data-aos="zoom-in" data-aos-delay="700">
+        Aspiring <span class="text-pink-400 font-semibold">MERN Stack Developer</span> & Creative Coder 🚀
+      </p>
+      <a href="#projects" class="inline-block mt-10 px-8 py-3 bg-sky-500 hover:bg-sky-600 transition duration-300 rounded-full shadow-lg text-white text-lg" data-aos="fade-up" data-aos-delay="900">
+        Explore My Work
+      </a>
+    </div>
+  </section>
+
+  <section id="projects" class="py-20 px-8 bg-white text-gray-900">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-12" data-aos="fade-down">My Technical Creations</h2>
+      <div class="grid md:grid-cols-2 gap-10">
+        <div class="bg-gray-100 p-6 rounded-xl shadow-lg" data-aos="flip-left">
+          <h3 class="text-2xl font-semibold mb-2">Personal Portfolio Website</h3>
+          <p>Crafted with HTML, CSS, and React.js to showcase my skills and projects in an interactive way.</p>
+        </div>
+        <div class="bg-gray-100 p-6 rounded-xl shadow-lg" data-aos="flip-right">
+          <h3 class="text-2xl font-semibold mb-2">MERN Stack To-Do App (Upcoming)</h3>
+          <p>A full-stack productivity app using MongoDB, Express, React, and Node.js to manage daily tasks.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 text-center px-6 bg-gradient-to-b from-sky-700 to-indigo-900">
+    <h2 class="text-4xl font-bold text-white mb-4" data-aos="zoom-in">Let's Build Something Incredible Together!</h2>
+    <p class="text-xl text-white" data-aos="fade-up">Open to internships, collaborations, and exciting tech projects ✨</p>
+    <a href="mailto:thajunbee38@gmail.com" class="mt-8 inline-block bg-white text-indigo-800 px-8 py-3 rounded-full font-semibold shadow-lg hover:bg-gray-200 transition duration-300" data-aos="fade-up" data-aos-delay="300">
+      Contact Me
+    </a>
+  </section>
+
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>
